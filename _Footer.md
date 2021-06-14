@@ -1,0 +1,1 @@
+Created for the DiscordServerBot wiki by Ryan Smith 
