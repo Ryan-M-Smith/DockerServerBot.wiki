@@ -1,4 +1,4 @@
-# Welcome to the DiscordServerBot wiki!
+# Bot Slash Commands
 
 The following is an except from [doc/usage.md](https://github.com/Ryan-M-Smith/DiscordServerBot/edit/master/doc/usage.md).
 It is a list of valid slash commands available with this Discord bot, as well as each command's parameters and a description
